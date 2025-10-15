@@ -1,0 +1,4 @@
+/Users/uskgg/Desktop/OOP/OOP_SECOND_LABA/build/CMakeFiles/ooplr2.dir
+/Users/uskgg/Desktop/OOP/OOP_SECOND_LABA/build/CMakeFiles/tests.dir
+/Users/uskgg/Desktop/OOP/OOP_SECOND_LABA/build/CMakeFiles/edit_cache.dir
+/Users/uskgg/Desktop/OOP/OOP_SECOND_LABA/build/CMakeFiles/rebuild_cache.dir
